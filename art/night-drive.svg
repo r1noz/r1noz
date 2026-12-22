@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="name description">
+<title id="name">r1noz / night drive</title><desc id="description">On a pure black background an green sun sets over a winding road and a triangulated mountain range.</desc>
+<defs>
+ <linearGradient id="land" x2="0.05" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#010503"/><stop offset="1" stop-color="#000000"/></linearGradient>
+ <radialGradient id="dusk"><stop stop-color="#32A85A" stop-opacity=".075"/><stop offset="1" stop-color="#32A85A" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fade"><stop stop-color="#000000"/><stop offset=".46" stop-color="#000000"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient>
+ <clipPath id="frame"><rect x=".5" y=".5" width="999" height="243" rx="14"/></clipPath>
+ <clipPath id="sun"><circle cx="783" cy="93" r="30"/></clipPath>
+</defs>
+<rect width="1000" height="244" fill="#000000"/><g clip-path="url(#frame)"><rect width="1000" height="244" fill="#000000"/>
+<ellipse cx="784" cy="99" rx="154" ry="101" fill="url(#dusk)"/>
+<g fill="#679778" opacity=".8"><circle cx="508" cy="51" r="1"/><circle cx="552" cy="32" r="1.25"/><circle cx="661" cy="36" r=".8"/><circle cx="704" cy="56" r="1.1"/><circle cx="827" cy="34" r=".8"/><circle cx="894" cy="48" r="1.4"/><circle cx="940" cy="28" r=".8"/><circle cx="971" cy="68" r="1"/></g>
+<circle cx="783" cy="93" r="30" fill="#32A85A"/>
+<g clip-path="url(#sun)" stroke="#06110a" opacity=".8"><path d="M747 98h72m-72 5h72m-72 6h72m-72 6h72" stroke-width="1.5"/></g>
+<path d="M380 140 444 116 482 121 536 95 566 102 614 76 635 85 663 80 716 110 736 104 777 120 816 110 864 81 895 91 930 69 960 82 1000 66V154H380Z" fill="#061009"/>
+<path d="m536 95 24 11 22 2 32-32 21 9 28-5 27 19m173-17 33 11 34-24 30 13" fill="none" stroke="#396b4a" opacity=".42" stroke-width="1"/>
+<path d="M400,144 441,128 481,100 527,115 570,91 615,112 659,123 707,128 748,132 787,137 830,128 877,114 922,82 966,103 1012,91 L1012,250 400,250 Z" fill="url(#land)"/><g fill="none" stroke="#528465" stroke-width=".85" stroke-linejoin="round"><polyline opacity="0.63" points="400,144 441,128 481,100 527,115 570,91 615,112 659,123 707,128 748,132 787,137 830,128 877,114 922,82 966,103 1012,91"/><path opacity=".36" d="M400,144 409,154M441,128 433,151M433,151 400,144M481,100 487,154M481,100 433,151M527,115 524,143M524,143 481,100M570,91 569,148M570,91 524,143M615,112 620,142M620,142 570,91M659,123 651,146M659,123 620,142M707,128 716,153M716,153 659,123M748,132 739,151M748,132 716,153M787,137 793,149M793,149 748,132M830,128 827,141M830,128 793,149M877,114 876,139M876,139 830,128M922,82 927,145M922,82 876,139M966,103 959,131M959,131 922,82M1012,91 1021,138M1012,91 959,131"/><polyline opacity="0.44" points="409,154 433,151 487,154 524,143 569,148 620,142 651,146 716,153 739,151 793,149 827,141 876,139 927,145 959,131 1021,138"/><path opacity=".36" d="M409,154 399,181M433,151 438,174M433,151 399,181M487,154 487,183M487,183 433,151M524,143 519,179M524,143 487,183M569,148 579,164M579,164 524,143M620,142 607,169M620,142 579,164M651,146 664,177M664,177 620,142M716,153 705,177M716,153 664,177M739,151 746,171M746,171 716,153M793,149 793,168M793,149 746,171M827,141 822,164M822,164 793,149M876,139 886,177M876,139 822,164M927,145 914,163M914,163 876,139M959,131 972,156M959,131 914,163M1021,138 1010,163M1010,163 959,131"/><polyline opacity="0.44" points="399,181 438,174 487,183 519,179 579,164 607,169 664,177 705,177 746,171 793,168 822,164 886,177 914,163 972,156 1010,163"/><path opacity=".36" d="M399,181 391,219M438,174 450,201M450,201 399,181M487,183 474,211M487,183 450,201M519,179 531,217M531,217 487,183M579,164 570,201M579,164 531,217M607,169 611,214M611,214 579,164M664,177 666,199M664,177 611,214M705,177 698,196M698,196 664,177M746,171 757,209M746,171 698,196M793,168 780,204M780,204 746,171M822,164 834,205M822,164 780,204M886,177 877,186M877,186 822,164M914,163 918,203M914,163 877,186M972,156 973,186M973,186 914,163M1010,163 1003,197M1010,163 973,186"/><polyline opacity="0.44" points="391,219 450,201 474,211 531,217 570,201 611,214 666,199 698,196 757,209 780,204 834,205 877,186 918,203 973,186 1003,197"/><path opacity=".36" d="M391,219 402,261M450,201 443,261M450,201 402,261M474,211 476,261M476,261 450,201M531,217 535,261M531,217 476,261M570,201 561,261M561,261 531,217M611,214 623,261M611,214 561,261M666,199 653,261M653,261 611,214M698,196 710,261M698,196 653,261M757,209 749,261M749,261 698,196M780,204 782,261M780,204 749,261M834,205 838,261M838,261 780,204M877,186 868,261M877,186 838,261M918,203 930,261M930,261 877,186M973,186 960,261M973,186 930,261M1003,197 1015,261M1015,261 973,186"/></g>
+<path d="M780 136C781 143 817 146 796 154S739 171 746 181s52 17 74 28 17 23 10 36h-83c50-25 46-29 30-36s-67-18-56-31 50-18 66-26-16-9-7-16Z" fill="#000000"/>
+<path d="M780 136c1 7 37 10 16 18s-57 17-50 27 52 17 74 28 17 23 10 36 M780 136c-9 7 23 8 7 16s-55 13-66 26 40 24 56 31 20 11-30 36" fill="none" stroke="#32A85A" stroke-width="1.15"/>
+<g fill="#32A85A"><path d="m791 149 2 0-3 2-1 0zM773 159l2 0-8 3-2 0zM744 170l3-1-5 4-2 0zM739 180l2 0 6 4-4-1zM766 193l5 1 11 4-5-1zM798 209l4 1 8 8-5-1zM800 232l7-1-10 13h-10z"/></g>
+<rect width="600" height="244" fill="url(#fade)"/>
+<g fill="#c3ead0"><text x="44" y="146" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="90" font-weight="700" letter-spacing="-5.5">r1noz</text></g>
+<path fill="#32A85A" d="M306 142h31v7h-31z"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="12" font-weight="normal">
+<text x="51" y="69" fill="#83a98e" letter-spacing="2.4">AFTER HOURS</text>
+<text x="51" y="185" fill="#a2b9a9" letter-spacing=".9">NATIVE GAMES</text><path d="M157 175l-4 12" stroke="#32A85A"/><text x="169" y="185" fill="#a2b9a9" letter-spacing=".9">GRAPHICS</text>
+</g>
+<path d="M39 22h12m-12 0v4m911 196h12m0 0v-4" stroke="#335e40" fill="none"/>
+</g><rect x=".5" y=".5" width="999" height="243" rx="14" fill="none" stroke="#14251b"/>
+</svg>
